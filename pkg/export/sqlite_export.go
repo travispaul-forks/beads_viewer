@@ -18,8 +18,6 @@ import (
 
 	"github.com/Dicklesworthstone/beads_viewer/pkg/analysis"
 	"github.com/Dicklesworthstone/beads_viewer/pkg/model"
-
-	_ "modernc.org/sqlite"
 )
 
 // SQLiteExporter exports bv data to a SQLite database for static deployment.

@@ -10,7 +10,6 @@ import (
 	"strings"
 
 	json "github.com/goccy/go-json"
-	_ "modernc.org/sqlite"
 )
 
 // ValidationOptions configures source validation behavior

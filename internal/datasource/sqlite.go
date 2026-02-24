@@ -7,8 +7,6 @@ import (
 	"strings"
 	"time"
 
-	_ "modernc.org/sqlite"
-
 	"github.com/Dicklesworthstone/beads_viewer/pkg/model"
 )
 
